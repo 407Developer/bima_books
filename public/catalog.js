@@ -14,7 +14,7 @@
   const areaInput = cartDialog.querySelector('[name="area"]');
   const announce = document.querySelector('#announce');
   const items = [...document.querySelectorAll('.item')];
-  const ageChips = [...document.querySelectorAll('[data-age]')];
+  const ageChips = [...document.querySelectorAll('.chip[data-age]')];
   const kindChips = [...document.querySelectorAll('.chip[data-kind]')];
   const filters = { age: '0-12', kind: 'all' };
 
@@ -170,16 +170,11 @@
       return;
     }
 
-    if (age) {
-      filters.age = age.dataset.age;
+    if (age || kind) {
+      if (age) filters.age = age.dataset.age;
+      if (kind) filters.kind = kind.dataset.kind;
       applyFilters();
-      if (age.closest('.hero')) document.querySelector('#shelf').scrollIntoView();
-      return;
-    }
-
-    if (kind) {
-      filters.kind = kind.dataset.kind;
-      applyFilters();
+      if (age?.closest('.hero')) document.querySelector('#shelf').scrollIntoView();
       return;
     }
 
