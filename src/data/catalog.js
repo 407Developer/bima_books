@@ -37,11 +37,10 @@ export const catalog = [
       "Party Panda",
       "Hey Duggee: The Potty Badge",
       "Sammy the Snail",
-      "Unicorn Princess Stories"
+      "The Usborne Book of Princess Stories"
     ],
     "tags": [
       "animals",
-      "textures",
       "cozy",
       "collection"
     ]
@@ -156,7 +155,7 @@ export const catalog = [
   },
   {
     "id": "unicorn-princess",
-    "title": "Unicorn Princess Stories",
+    "title": "The Usborne Book of Princess Stories",
     "note": "Hardcover, pre-loved",
     "kind": "book",
     "price": 2500,
