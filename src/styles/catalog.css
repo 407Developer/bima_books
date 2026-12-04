@@ -85,7 +85,7 @@ h1 { max-width: 11ch; font-size: clamp(2.85rem, 11.5vw, 6rem); }
 .shelf-head { flex-wrap: wrap; align-items: baseline; gap: 0px 1rem; display: flex; }
 .count { color: var(--soft); font-size: 0.95rem; }
 .filters { margin: 1rem calc(-1 * var(--gutter)) 0; padding: .25rem var(--gutter); scrollbar-width: none; gap: 1.25rem; display: flex; overflow-x: auto; }
-.filters .chips { flex-wrap: nowrap; }
+.filters .chips { flex-wrap: nowrap; flex: none; }
 .grid { grid-template-columns: repeat(2, minmax(0px, 1fr)); gap: 2.25rem 0.875rem; margin-top: 1.25rem; padding: 0px; list-style: none; display: grid; }
 @media (width >= 40rem) {
   .grid { grid-template-columns: repeat(3, minmax(0px, 1fr)); gap: 3rem 1.5rem; }
