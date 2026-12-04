@@ -220,6 +220,7 @@
       budget && `Budget: ₦${budget.replace(/^₦/, '')}`
     ].filter(Boolean).join('\n');
 
+    window.fbq?.('track', 'Contact');
     window.open(whatsappUrl(message), '_blank', 'noopener');
   });
 
