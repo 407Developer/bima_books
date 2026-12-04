@@ -39,7 +39,7 @@ a { color: inherit; text-underline-offset: 0.2em; text-decoration-thickness: 1px
 .moon-dark { fill: var(--night); }
 .moon-lit { fill: var(--moon); transition: d .8s var(--ease); }
 .cart-count { background: var(--harmattan); min-width: 1.9rem; height: 1.9rem; color: var(--night); border-radius: 999px; place-items: center; padding-inline: 0.4rem; display: grid; }
-.sale { background: var(--harmattan); color: var(--night); color-scheme: light; }
+.sale { --glow: var(--night); background: var(--harmattan); color: var(--night); color-scheme: light; }
 .sale-bar { gap: 0.75rem; padding-block: 0.9rem; display: grid; }
 .sale-bar p { max-width: 52ch; }
 .sale-bar .btn { justify-self: start; min-height: 2.75rem; padding-block: 0.5rem; }
