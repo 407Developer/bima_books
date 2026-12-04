@@ -21,11 +21,14 @@
   fbq('track', 'PageView');
 
   const total = (items) => Object.values(items).reduce((sum, qty) => sum + qty, 0);
-  let count = window.BimaCart ? window.BimaCart.count() : 0;
+  let count = window.BimaCart.count();
   window.addEventListener('bima:cart', (event) => {
     const next = total(event.detail.items);
     if (next > count) fbq('track', 'AddToCart');
     count = next;
+  });
+  window.addEventListener('storage', () => {
+    count = window.BimaCart.count();
   });
 
   document.addEventListener('click', (event) => {
