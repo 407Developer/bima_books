@@ -92,6 +92,8 @@ h1 { max-width: 11ch; font-size: clamp(2.85rem, 11.5vw, 6rem); }
 .ticket-price { font-variant-numeric: tabular-nums; font-size: 1.2rem; font-weight: 700; line-height: 1.15; }
 .ticket-meta { font-size: 0.8125rem; line-height: 1.3; }
 .item h3 { text-wrap: balance; flex: 1 1 0%; margin: 0.8rem 0px 0.9rem; font-size: 1.0625rem; line-height: 1.25; }
+.item h3:has(+ .contents) { flex: none; }
+.item .contents { flex: 1 1 0%; color: var(--soft); margin: -0.5rem 0px 0.9rem; font-size: 0.875rem; line-height: 1.35; }
 .add { background: var(--fire); min-height: 2.875rem; color: var(--night); font: 700 .975rem/1.1 var(--body); cursor: pointer; border: 0px; border-radius: 0.6rem; justify-content: center; align-items: center; gap: 0.35rem; transition: background-color 0.2s; display: flex; }
 .add:hover { background: var(--fire-hover); }
 .stepper { box-shadow: inset 0 0 0 2px var(--glow); font-variant-numeric: tabular-nums; text-align: center; border-radius: 0.6rem; grid-template-columns: 2.875rem 1fr 2.875rem; align-items: center; font-weight: 700; display: grid; }

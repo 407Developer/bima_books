@@ -1,5 +1,52 @@
 export const catalog = [
   {
+    "id": "sale-bundle-a",
+    "title": "Christmas Bundle A",
+    "note": "3 Christmas storybooks",
+    "kind": "bundle",
+    "price": 5000,
+    "ages": [
+      3,
+      6
+    ],
+    "image": "/img/sale-bundle-a.webp",
+    "contents": [
+      "The Story of Christmas",
+      "The Polar Bear Who Saved Christmas",
+      "Aliens Love Panta Claus"
+    ],
+    "tags": [
+      "classic",
+      "bedtime",
+      "collection"
+    ]
+  },
+  {
+    "id": "sale-bundle-b",
+    "title": "Christmas Bundle B",
+    "note": "6 Christmas storybooks",
+    "kind": "bundle",
+    "price": 10000,
+    "ages": [
+      1,
+      6
+    ],
+    "image": "/img/sale-bundle-b.webp",
+    "contents": [
+      "Dear Santa",
+      "King Rollo's Winter",
+      "The Snow Fairy and the Spaceman",
+      "Cookies Christmas Invention",
+      "James Brown Jingle Spells",
+      "The Christmas Selfie Contest"
+    ],
+    "tags": [
+      "bedtime",
+      "cozy",
+      "collection"
+    ]
+  },
+  {
     "id": "dinosaur",
     "title": "Disney's Dinosaur",
     "note": "Hardcover",

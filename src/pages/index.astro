@@ -91,6 +91,7 @@ import { catalog, formatNaira, cardMeta } from '../data/catalog.js';
                                 <span class="ticket-meta">{cardMeta(item)}</span>
                             </p>
                             <h3>{item.title}</h3>
+                            {item.contents && <p class="contents">{item.contents.join(' · ')}</p>}
                             <button class="add" type="button" data-add={item.id}>
                                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                     <path d="M12 5v14M5 12h14"></path>
