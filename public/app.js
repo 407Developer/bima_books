@@ -331,7 +331,8 @@ function scoreBook(book) {
 }
 
 function pickBooks() {
-  return [...books]
+  return books
+    .filter((book) => ageMatches(book, state.answers.age))
     .map((book, index) => ({ book, score: scoreBook(book), index }))
     .sort((a, b) => b.score - a.score || a.index - b.index)
     .slice(0, 3)
