@@ -15,7 +15,7 @@
   const announce = document.querySelector('#announce');
   const items = [...document.querySelectorAll('.item')];
   const ageChips = [...document.querySelectorAll('[data-age]')];
-  const kindChips = [...document.querySelectorAll('[data-kind]')];
+  const kindChips = [...document.querySelectorAll('.chip[data-kind]')];
   const filters = { age: '0-12', kind: 'all' };
 
   function money(amount) {
@@ -127,7 +127,7 @@
 
     for (const item of items) {
       const matchesAge = Number(item.dataset.min) <= max && Number(item.dataset.max) >= min;
-      const matchesKind = filters.kind === 'all' || item.dataset.kind === filters.kind;
+      const matchesKind = filters.kind === 'all' || item.dataset.type === filters.kind;
       const show = matchesAge && matchesKind;
       item.hidden = !show;
       if (show) visible += 1;

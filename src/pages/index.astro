@@ -91,7 +91,7 @@ import { catalog, formatNaira, cardMeta } from '../data/catalog.js';
                 </div>
                 <ul class="grid">
                     {catalog.map((item, index) => (
-                        <li class="item" data-kind={item.kind} data-min={item.ages[0]} data-max={item.ages[1]}>
+                        <li class="item" data-type={item.kind} data-min={item.ages[0]} data-max={item.ages[1]}>
                             <img src={item.image} alt="" width="480" height="600" loading={index < 2 ? 'eager' : 'lazy'} decoding="async">
                             <p class="ticket">
                                 <span class="ticket-price">{formatNaira(item.price)}</span>
