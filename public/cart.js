@@ -1,11 +1,12 @@
 (function () {
   const KEY = 'bima-cart';
   const LEGACY_KEY = 'bimaOrder';
+  const known = new Set(window.BIMA_CATALOG.map((item) => item.id));
 
   function normalize(value) {
     if (Array.isArray(value)) {
       return value.reduce((items, id) => {
-        if (typeof id === 'string' && id) items[id] = (items[id] || 0) + 1;
+        if (known.has(id)) items[id] = (items[id] || 0) + 1;
         return items;
       }, {});
     }
@@ -14,7 +15,7 @@
 
     return Object.entries(value).reduce((items, [id, quantity]) => {
       const qty = Math.max(0, Math.floor(Number(quantity) || 0));
-      if (qty > 0) items[id] = qty;
+      if (qty > 0 && known.has(id)) items[id] = qty;
       return items;
     }, {});
   }
