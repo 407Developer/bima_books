@@ -171,17 +171,22 @@ cite { color: var(--soft); margin-top: 0.75rem; font-style: normal; display: blo
 }
 .foot { border-top: 1px solid var(--resist); color: var(--soft); padding-block: 2rem 2.5rem; font-size: 0.95rem; }
 .foot p + p { margin-top: 0.4rem; }
-.cart { width: 100%; max-width: 100%; max-height: 88svh; padding: 1.25rem var(--gutter) 1.5rem; overscroll-behavior: contain; border: 0px; border-radius: 1.25rem 1.25rem 0px 0px; margin: auto 0px 0px; }
-.cart[open] { align-content: start; gap: 1rem; display: grid; }
+.cart { width: 100%; max-width: 100%; max-height: 88svh; padding: 1.25rem var(--gutter) 1.5rem; overscroll-behavior: contain; border: 0px; border-radius: 1.25rem 1.25rem 0px 0px; margin: auto 0px 0px; align-content: start; gap: 1rem; }
+.cart[open] { display: grid; }
 .cart::backdrop { background: rgba(5, 9, 28, 0.72); }
 @media (prefers-reduced-motion: no-preference) {
   .cart { transition: translate .45s var(--ease), overlay .45s allow-discrete, display .45s allow-discrete; }
+  .cart:not([open]) { translate: 0px 100%; }
+  .cart::backdrop { transition: background-color .45s; }
+  .cart:not([open])::backdrop { background-color: transparent; }
   @starting-style {
   .cart[open] { translate: 0px 100%; }
+  .cart[open]::backdrop { background-color: transparent; }
 }
 }
 @media (width >= 48rem) {
   .cart { border-radius: 0px; width: 27rem; height: 100svh; max-height: 100svh; margin: 0px 0px 0px auto; padding-inline: 1.75rem; }
+  .cart:not([open]) { translate: 100%; }
   @starting-style {
   .cart[open] { translate: 100%; }
 }
