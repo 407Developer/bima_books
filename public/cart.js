@@ -28,10 +28,11 @@
   }
 
   function write(items) {
+    const before = count();
     const normalized = normalize(items);
     localStorage.setItem(KEY, JSON.stringify(normalized));
     updateBadges();
-    window.dispatchEvent(new CustomEvent('bima:cart', { detail: { items: normalized } }));
+    window.dispatchEvent(new CustomEvent('bima:cart', { detail: { items: normalized, before } }));
   }
 
   function set(id, quantity) {

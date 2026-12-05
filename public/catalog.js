@@ -14,8 +14,8 @@
   const areaInput = cartDialog.querySelector('[name="area"]');
   const announce = document.querySelector('#announce');
   const items = [...document.querySelectorAll('.item')];
-  const ageChips = [...document.querySelectorAll('[data-age]')];
-  const kindChips = [...document.querySelectorAll('[data-kind]')];
+  const ageChips = [...document.querySelectorAll('.chip[data-age]')];
+  const kindChips = [...document.querySelectorAll('.chip[data-kind]')];
   const filters = { age: '0-12', kind: 'all' };
 
   function money(amount) {
@@ -127,7 +127,7 @@
 
     for (const item of items) {
       const matchesAge = Number(item.dataset.min) <= max && Number(item.dataset.max) >= min;
-      const matchesKind = filters.kind === 'all' || item.dataset.kind === filters.kind;
+      const matchesKind = filters.kind === 'all' || item.dataset.type === filters.kind;
       const show = matchesAge && matchesKind;
       item.hidden = !show;
       if (show) visible += 1;
@@ -170,16 +170,11 @@
       return;
     }
 
-    if (age) {
-      filters.age = age.dataset.age;
+    if (age || kind) {
+      if (age) filters.age = age.dataset.age;
+      if (kind) filters.kind = kind.dataset.kind;
       applyFilters();
-      if (age.closest('.hero')) document.querySelector('#shelf').scrollIntoView();
-      return;
-    }
-
-    if (kind) {
-      filters.kind = kind.dataset.kind;
-      applyFilters();
+      if (age?.closest('.hero')) document.querySelector('#shelf').scrollIntoView();
       return;
     }
 
@@ -225,6 +220,7 @@
       budget && `Budget: ₦${budget.replace(/^₦/, '')}`
     ].filter(Boolean).join('\n');
 
+    window.fbq?.('track', 'Contact');
     window.open(whatsappUrl(message), '_blank', 'noopener');
   });
 

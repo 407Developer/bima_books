@@ -39,6 +39,13 @@ a { color: inherit; text-underline-offset: 0.2em; text-decoration-thickness: 1px
 .moon-dark { fill: var(--night); }
 .moon-lit { fill: var(--moon); transition: d .8s var(--ease); }
 .cart-count { background: var(--harmattan); min-width: 1.9rem; height: 1.9rem; color: var(--night); border-radius: 999px; place-items: center; padding-inline: 0.4rem; display: grid; }
+.sale { --glow: var(--night); background: var(--harmattan); color: var(--night); color-scheme: light; }
+.sale-bar { gap: 0.75rem; padding-block: 0.9rem; display: grid; }
+.sale-bar p { max-width: 52ch; }
+.sale-bar .btn { justify-self: start; min-height: 2.75rem; padding-block: 0.5rem; }
+@media (width >= 48rem) {
+  .sale-bar { grid-template-columns: 1fr auto; align-items: center; }
+}
 .hero { background: var(--night) url(/adire.svg) 0 0 / 96px; padding-block: 0.5rem 2rem; overflow: hidden; }
 .moon { width: 46vw; margin: 0.75rem -4vw -3rem auto; position: relative; }
 .moon img { clip-path: circle(49.4%); width: 100%; position: relative; }
@@ -78,7 +85,7 @@ h1 { max-width: 11ch; font-size: clamp(2.85rem, 11.5vw, 6rem); }
 .shelf-head { flex-wrap: wrap; align-items: baseline; gap: 0px 1rem; display: flex; }
 .count { color: var(--soft); font-size: 0.95rem; }
 .filters { margin: 1rem calc(-1 * var(--gutter)) 0; padding: .25rem var(--gutter); scrollbar-width: none; gap: 1.25rem; display: flex; overflow-x: auto; }
-.filters .chips { flex-wrap: nowrap; }
+.filters .chips { flex-wrap: nowrap; flex: none; }
 .grid { grid-template-columns: repeat(2, minmax(0px, 1fr)); gap: 2.25rem 0.875rem; margin-top: 1.25rem; padding: 0px; list-style: none; display: grid; }
 @media (width >= 40rem) {
   .grid { grid-template-columns: repeat(3, minmax(0px, 1fr)); gap: 3rem 1.5rem; }
@@ -92,6 +99,8 @@ h1 { max-width: 11ch; font-size: clamp(2.85rem, 11.5vw, 6rem); }
 .ticket-price { font-variant-numeric: tabular-nums; font-size: 1.2rem; font-weight: 700; line-height: 1.15; }
 .ticket-meta { font-size: 0.8125rem; line-height: 1.3; }
 .item h3 { text-wrap: balance; flex: 1 1 0%; margin: 0.8rem 0px 0.9rem; font-size: 1.0625rem; line-height: 1.25; }
+.item h3:has(+ .contents) { flex: none; }
+.item .contents { flex: 1 1 0%; color: var(--soft); margin: -0.5rem 0px 0.9rem; font-size: 0.875rem; line-height: 1.35; }
 .add { background: var(--fire); min-height: 2.875rem; color: var(--night); font: 700 .975rem/1.1 var(--body); cursor: pointer; border: 0px; border-radius: 0.6rem; justify-content: center; align-items: center; gap: 0.35rem; transition: background-color 0.2s; display: flex; }
 .add:hover { background: var(--fire-hover); }
 .stepper { box-shadow: inset 0 0 0 2px var(--glow); font-variant-numeric: tabular-nums; text-align: center; border-radius: 0.6rem; grid-template-columns: 2.875rem 1fr 2.875rem; align-items: center; font-weight: 700; display: grid; }

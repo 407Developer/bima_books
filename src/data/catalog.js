@@ -1,5 +1,51 @@
 export const catalog = [
   {
+    "id": "sale-bundle-a",
+    "title": "Bundle A: Classic Stories",
+    "note": "3 books, usually ₦5,500",
+    "kind": "bundle",
+    "price": 5000,
+    "ages": [
+      3,
+      10
+    ],
+    "image": "/img/sale-bundle-a.webp",
+    "contents": [
+      "Robin Hood",
+      "The Taming of the Shrew",
+      "The Lion King"
+    ],
+    "tags": [
+      "classic",
+      "adventurous",
+      "collection"
+    ]
+  },
+  {
+    "id": "sale-bundle-b",
+    "title": "Bundle B: Little Ones",
+    "note": "5 books, usually ₦10,500",
+    "kind": "bundle",
+    "price": 10000,
+    "ages": [
+      0,
+      6
+    ],
+    "image": "/img/sale-bundle-b.webp",
+    "contents": [
+      "Baby Touch and Feel: Animals",
+      "Party Panda",
+      "Hey Duggee: The Potty Badge",
+      "Sammy the Snail",
+      "The Usborne Book of Princess Stories"
+    ],
+    "tags": [
+      "animals",
+      "cozy",
+      "collection"
+    ]
+  },
+  {
     "id": "dinosaur",
     "title": "Disney's Dinosaur",
     "note": "Hardcover",
@@ -109,7 +155,7 @@ export const catalog = [
   },
   {
     "id": "unicorn-princess",
-    "title": "Unicorn Princess Stories",
+    "title": "The Usborne Book of Princess Stories",
     "note": "Hardcover, pre-loved",
     "kind": "book",
     "price": 2500,

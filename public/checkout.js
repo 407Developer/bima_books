@@ -177,6 +177,7 @@
       ? `https://wa.me/${number}?text=${encodeURIComponent(message)}`
       : `https://api.whatsapp.com/send?text=${encodeURIComponent(message)}`;
 
+    window.fbq?.('track', 'Contact');
     if (paid) {
       window.location.href = url;
     } else {
