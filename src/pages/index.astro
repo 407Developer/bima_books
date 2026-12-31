@@ -35,13 +35,6 @@ import { catalog, formatNaira, cardMeta } from '../data/catalog.js';
     </header>
 
     <main id="top">
-        <section class="sale" aria-labelledby="sale-title">
-            <div class="wrap sale-bar">
-                <p><strong id="sale-title">Book Bundle Sale, 5–15 December.</strong> 7 bundles of 3 books, from ₦5,000. Buy 2 sale bundles and get a free gift.</p>
-                <a class="btn btn-night" href="#shelf" data-age="0-12" data-kind="bundle">See the bundles</a>
-            </div>
-        </section>
-
         <section class="hero">
             <div class="wrap hero-grid">
                 <div class="moon">
@@ -98,7 +91,6 @@ import { catalog, formatNaira, cardMeta } from '../data/catalog.js';
                                 <span class="ticket-meta">{cardMeta(item)}</span>
                             </p>
                             <h3>{item.title}</h3>
-                            {item.contents && <p class="contents">{item.contents.join(' · ')}</p>}
                             <button class="add" type="button" data-add={item.id}>
                                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                                     <path d="M12 5v14M5 12h14"></path>
@@ -250,7 +242,7 @@ import { catalog, formatNaira, cardMeta } from '../data/catalog.js';
                     <p>There is no wrong way to read to a toddler. Skip pages, repeat pages, make silly voices and let them lead. That is still reading.</p>
                 </blockquote>
                 <div class="close-actions">
-                    <a class="btn btn-fire" href="https://wa.me/2349025742445?text=Hello%20Bima%20Books%2C%20I%20saw%20your%20December%20book%20bundle%20sale%20and%20I%20would%20like%20to%20order." target="_blank" rel="noopener">
+                    <a class="btn btn-fire" href="https://wa.me/2349025742445?text=Hello%20Bima%20Books%2C%20I%20would%20like%20to%20order." target="_blank" rel="noopener">
                         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                             <path d="M7.9 20A9 9 0 1 0 4 16.1L2.5 21.5Z"></path>
                             <path d="M9.2 8.4c-.5.3-.9.8-.8 1.5.3 2.7 2.5 4.9 5.2 5.4.8.1 1.4-.3 1.7-.9l-1.8-1.1-.9.7a4.2 4.2 0 0 1-2.2-2.2l.7-.9z"></path>
@@ -274,7 +266,7 @@ import { catalog, formatNaira, cardMeta } from '../data/catalog.js';
         <div class="wrap">
             <p>Bima Books, Abuja. Storybooks and learning toys for ages 0 to 12.</p>
             <p>
-                <a href="https://wa.me/2349025742445?text=Hello%20Bima%20Books%2C%20I%20saw%20your%20December%20book%20bundle%20sale%20and%20I%20would%20like%20to%20order." target="_blank" rel="noopener">WhatsApp +234 902 574 2445</a> · <a href="https://www.instagram.com/bima_books/">@bima_books</a>
+                <a href="https://wa.me/2349025742445?text=Hello%20Bima%20Books%2C%20I%20would%20like%20to%20order." target="_blank" rel="noopener">WhatsApp +234 902 574 2445</a> · <a href="https://www.instagram.com/bima_books/">@bima_books</a>
             </p>
         </div>
     </footer>

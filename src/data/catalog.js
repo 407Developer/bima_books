@@ -1,163 +1,5 @@
 export const catalog = [
   {
-    "id": "sale-bundle-1",
-    "title": "Bundle 1: Baby's First Library",
-    "note": "3 books, usually ₦6,500",
-    "kind": "bundle",
-    "price": 5000,
-    "ages": [
-      0,
-      3
-    ],
-    "image": "/img/sale-bundle-1.webp",
-    "contents": [
-      "My First Lift and Learn: First Words",
-      "My First Baby Book: Baby Play",
-      "First Words: My House"
-    ],
-    "tags": [
-      "first-words",
-      "vocab",
-      "lift-flap",
-      "collection"
-    ]
-  },
-  {
-    "id": "sale-bundle-2",
-    "title": "Bundle 2: Play and Discovery",
-    "note": "3 books, usually ₦6,500",
-    "kind": "bundle",
-    "price": 5000,
-    "ages": [
-      1,
-      3
-    ],
-    "image": "/img/sale-bundle-2.webp",
-    "contents": [
-      "King Rollo's Winter",
-      "Hiding",
-      "Hey Duggee: The Potty Badge"
-    ],
-    "tags": [
-      "board",
-      "routine",
-      "silly",
-      "collection"
-    ]
-  },
-  {
-    "id": "sale-bundle-3",
-    "title": "Bundle 3: Early Readers",
-    "note": "3 books, usually ₦7,000",
-    "kind": "bundle",
-    "price": 5000,
-    "ages": [
-      6,
-      9
-    ],
-    "image": "/img/sale-bundle-3.webp",
-    "contents": [
-      "Jemima the Pig and the 127 Acorns",
-      "The Puppy Express",
-      "Lucky Chance the New Foal"
-    ],
-    "tags": [
-      "animals",
-      "adventurous",
-      "collection"
-    ]
-  },
-  {
-    "id": "sale-bundle-4",
-    "title": "Bundle 4: Christmas Storytime",
-    "note": "3 books, usually ₦6,000",
-    "kind": "bundle",
-    "price": 5000,
-    "ages": [
-      3,
-      5
-    ],
-    "image": "/img/sale-bundle-4.webp",
-    "contents": [
-      "Cookie's Christmas Invention",
-      "Aliens Love Panta Claus",
-      "The Christmas Selfie Contest"
-    ],
-    "tags": [
-      "silly",
-      "cozy",
-      "collection"
-    ]
-  },
-  {
-    "id": "sale-bundle-5",
-    "title": "Bundle 5: Preschool Read-Alouds",
-    "note": "3 books, usually ₦12,000",
-    "kind": "bundle",
-    "price": 10000,
-    "ages": [
-      3,
-      5
-    ],
-    "image": "/img/sale-bundle-5.webp",
-    "contents": [
-      "Thomas and the Ten Balloons",
-      "The Boat Noah Built (pop-up)",
-      "Superworm"
-    ],
-    "tags": [
-      "animals",
-      "classic",
-      "collection"
-    ]
-  },
-  {
-    "id": "sale-bundle-6",
-    "title": "Bundle 6: Learning to Talk",
-    "note": "3 books, usually ₦12,000",
-    "kind": "bundle",
-    "price": 10000,
-    "ages": [
-      1,
-      3
-    ],
-    "image": "/img/sale-bundle-6.webp",
-    "contents": [
-      "Chug Chug Tractor",
-      "Party Panda (puppet book)",
-      "Axel Scheffler's Noisy Farm"
-    ],
-    "tags": [
-      "first-words",
-      "vocab",
-      "animals",
-      "collection"
-    ]
-  },
-  {
-    "id": "sale-bundle-7",
-    "title": "Bundle 7: Little Dreamers",
-    "note": "3 books, usually ₦7,000",
-    "kind": "bundle",
-    "price": 5000,
-    "ages": [
-      3,
-      5
-    ],
-    "image": "/img/sale-bundle-7.webp",
-    "contents": [
-      "The Princess and the Wizard",
-      "The Snow Fairy and the Spaceman",
-      "Blossom and the Magic Forest"
-    ],
-    "tags": [
-      "classic",
-      "cozy",
-      "bedtime",
-      "collection"
-    ]
-  },
-  {
     "id": "dinosaur",
     "title": "Disney's Dinosaur",
     "note": "Hardcover",
@@ -214,7 +56,7 @@ export const catalog = [
     "title": "Baby Touch and Feel: Animals",
     "note": "DK board book",
     "kind": "book",
-    "price": 1500,
+    "price": 3500,
     "ages": [
       0,
       2
@@ -233,7 +75,7 @@ export const catalog = [
     "title": "Party Panda",
     "note": "Finger puppet board book",
     "kind": "book",
-    "price": 2500,
+    "price": 3500,
     "ages": [
       0,
       3
@@ -252,7 +94,7 @@ export const catalog = [
     "title": "Hey Duggee: The Potty Badge",
     "note": "Board book",
     "kind": "book",
-    "price": 2500,
+    "price": 3500,
     "ages": [
       0,
       5
